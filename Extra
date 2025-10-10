@@ -1,0 +1,13 @@
+SGD (Stochastic Gradient Descent) is the most basic optimizer.
+It updates weights using the gradient of the loss with a fixed learning rate. 
+It’s simple and effective but can be slow to converge and sensitive to the learning rate.
+
+Adagrad improves on this by giving each parameter i
+ts own adaptive learning rate — parameters that change a lot get smaller updates, 
+and rarely changing ones get bigger updates. This helps especially in sparse datasets 
+like text data. The downside is that the learning rate keeps decreasing, which can stop learning too early.
+
+Adam (Adaptive Moment Estimation) combines the ideas of momentum and adaptive learning rates. 
+It keeps track of both the average gradient and the average of squared gradients, s
+o it converges faster and more smoothly. It’s the most widely used optimizer because 
+it works well for most deep learning models out of the box.
